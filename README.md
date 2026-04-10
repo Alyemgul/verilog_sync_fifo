@@ -82,7 +82,7 @@ The testbench verifies:
 ![Read](images/read_op.png)
 
 ### Full and Empty Conditions
-![Full and Empty](images/full_empty.png)
+![Full and Empty](images/fulll_empty.png)
 
 ## Example Behavior
 
